@@ -1,29 +1,45 @@
-# Hi, I’m Kirthika 👋
+![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kirthika%20G&fontSize=50&fontColor=fff&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=58)
 
-Aspiring Software Developer from Chennai, studying B.Sc. Computer Science (2027).
-I build clean, responsive web apps and I’m open to internships and entry-level roles.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6366F1&center=true&vCenter=true&width=520&lines=Full+stack+developer+in+the+making;Building+clean+web+apps;Open+to+internships+and+entry-level+roles" alt="typing">
+</p>
 
 ## 🛠 Skills
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-Also learning: Java, Python, SQL and DSA.
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,django,mongodb,mysql,java,python,vscode" alt="skills">
+</p>
 
 ## 🚀 Projects
+- **YouTube Clone**: full stack video platform with uploads, sign-in, search, likes and comments
+- **Stock Management System**: responsive tool for products, stock and inventory updates
+- **Cookbook**: front-end recipe site to browse and search recipes
 
-- **YouTube Clone**: full stack video platform with uploads, sign-in, search, likes and comments. *(JavaScript, Node.js, Express.js, MongoDB)*
-- **Stock Management System**: responsive tool for products, stock and inventory updates. *(HTML, CSS, JavaScript)*
-- **Cookbook**: front-end recipe site to browse and search recipes. *(HTML, CSS, JavaScript)*
+## 🌐 Portfolio
+[kirthikagk.github.io](https://kirthikagk.github.io)
 
-## 📫 Connect with me
+## 📫 Connect
+[Email](mailto:kithikagokul5@gmail.com)
 
-- Email: [kithikagokul5@gmail.com](mailto:kithikagokul5@gmail.com)
-- LinkedIn: [Add your LinkedIn link here](https://www.linkedin.com/)
+<img src="https://github-readme-stats.vercel.app/api?username=kirthikagk&show_icons=true&theme=tokyonight" alt="stats">![banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kirthika%20G&fontSize=50&fontColor=fff&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=58)
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6366F1&center=true&vCenter=true&width=520&lines=Full+stack+developer+in+the+making;Building+clean+web+apps;Open+to+internships+and+entry-level+roles" alt="typing">
+</p>
+
+## 🛠 Skills
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,django,mongodb,mysql,java,python,vscode" alt="skills">
+</p>
+
+## 🚀 Projects
+- **YouTube Clone**: full stack video platform with uploads, sign-in, search, likes and comments
+- **Stock Management System**: responsive tool for products, stock and inventory updates
+- **Cookbook**: front-end recipe site to browse and search recipes
+
+## 🌐 Portfolio
+[kirthikagk.github.io](https://kirthikagk.github.io)
+
+## 📫 Connect
+[Email](mailto:kithikagokul5@gmail.com)
+
+<img src="https://github-readme-stats.vercel.app/api?username=kirthikagk&show_icons=true&theme=tokyonight" alt="stats">
