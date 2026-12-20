@@ -18,4 +18,4 @@
 [kirthikagk.github.io](https://kirthikagk.github.io)
 
 ## 📫 Connect
-[Email](mailto:kithikagokul5@gmail.com)
+[Email](mailto:kithikagokul5@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kirthika-gokul-464876363)
